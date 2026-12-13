@@ -1,0 +1,11 @@
+/build/
+/target/
+/data/*.bin
+/data/*.tmp
+/data/*.lock
+/reports/
+*.log
+/data/mysql.properties
+/dist/lib/
+*.docx
+docs/phan-ca-nhan-trinh-hai-au.md
